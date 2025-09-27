@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://dfhh4ac8jtyp7"]
+
+[ext_resource type="Texture2D" uid="uid://darnqwx2arrw6" path="res://assets/Retro Game Over Screen.png" id="1_oex3p"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-114.000015, 0)
+scale = Vector2(1.3076172, 0.725586)
+texture = ExtResource("1_oex3p")
+centered = false
